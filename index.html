@@ -3,173 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ôn tập &amp; Luyện thi Toán THPT (Lớp 10 · 11 · 12)</title>
+<title>Tuyển tập 9 đề thi HK1 Toán 10 (có lời giải chi tiết)</title>
 <style>
-:root{--m:#1D4E7A;--chu:#1E1A1B}
+:root{--m:#85CED1;--chu:#1E1A1B}
 *{box-sizing:border-box}
 body{margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:var(--chu);font:16px/1.45 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 .khung{max-width:1080px;margin:0 auto;padding:0 16px}
-.dau{background:linear-gradient(135deg,var(--m),color-mix(in srgb,var(--m) 88%,#000));color:#fff;padding:28px 0 24px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.dau{background:linear-gradient(135deg,var(--m),color-mix(in srgb,var(--m) 88%,#000));color:color-mix(in srgb,var(--m) 24%,#000);padding:26px 0 22px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
 .dau h1{margin:0;font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.25}
 .dau p{margin:.35em 0 0}.dau p:empty{display:none}
-.tim{margin:18px 0 10px}.tim input{width:100%;font:inherit;padding:10px 14px;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);border-radius:999px;background:#fff}
-.loc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
-.loc-nut{appearance:none;cursor:pointer;font:600 .92rem/1 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--m) 42%,#ccd);background:#fff;color:var(--m);display:inline-flex;align-items:center;gap:6px;transition:background .15s,color .15s,box-shadow .15s,border-color .15s}
-.loc-nut:hover{background:color-mix(in srgb,var(--m) 8%,#fff);border-color:var(--m)}
-.loc-nut.chon{background:var(--m);color:#fff;border-color:var(--m);box-shadow:0 2px 6px rgba(29,78,122,.24)}
-.loc-nut:focus-visible{outline:3px solid #111;outline-offset:2px}
-.loc-dem{font-size:.8em;font-weight:700;padding:2px 7px;border-radius:999px;background:color-mix(in srgb,var(--m) 12%,#fff);color:var(--m)}
-.loc-nut.chon .loc-dem{background:rgba(255,255,255,.22);color:#fff}
-.nhom{margin:20px 0 6px;font-size:1.12rem;color:color-mix(in srgb,var(--m) 50%,#000)}
+.tim{margin:18px 0 6px}.tim input{width:100%;font:inherit;padding:10px 14px;border:1px solid color-mix(in srgb,var(--m) 45%,#ddd);border-radius:12px;background:#fff}
+.nhom{margin:22px 0 6px;font-size:1.12rem;color:color-mix(in srgb,var(--m) 50%,#000)}
 .bai{display:grid;grid-template-columns:2.4em minmax(9em,1fr) auto;align-items:center;gap:8px 12px;background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:9px 12px;margin:8px 0}
 .so{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.88rem;font-weight:700;background:color-mix(in srgb,var(--m) 16%,#fff);color:color-mix(in srgb,var(--m) 50%,#000)}
 .ten{font-weight:700;overflow-wrap:anywhere}
-.nut{display:grid;grid-template-columns:repeat(3,122px);gap:6px}
-.n{display:flex;align-items:center;justify-content:center;gap:6px;min-height:37px;padding:6px 8px;border-radius:8px;color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;white-space:nowrap}
+.nut{display:grid;grid-template-columns:repeat(4,122px);gap:6px}
+.n{display:flex;align-items:center;justify-content:center;gap:6px;min-height:37px;padding:6px 8px;border-radius:4px;color:#fff;text-decoration:none;font-weight:600;font-size:.88rem;white-space:nowrap}
 .n:hover{filter:brightness(1.12)}.n:focus-visible{outline:3px solid #111;outline-offset:2px}
 .bai-giang{background:#1C7378}.luyen-tap{background:#2C5D96}.lam-bai{background:#BA3A2C}.trinh-chieu{background:#8D3567}
-.trong{display:none}
-#khong{background:#fff;border:1px dashed color-mix(in srgb,var(--m) 40%,#ccd);border-radius:12px;padding:18px;text-align:center;color:#455;margin:16px 0}
+.trong{visibility:hidden}
 [hidden]{display:none!important}
 footer{text-align:center;color:#566;padding:22px 0 30px;font-size:.93rem}
-@media(max-width:860px){.bai{grid-template-columns:2.2em 1fr}.nut{grid-column:1/-1;grid-template-columns:repeat(3,1fr)}}
-@media(max-width:560px){.nut{grid-template-columns:1fr 1fr}.n{min-height:44px}.trong{display:none}.loc-nut{padding:8px 13px;font-size:.88rem}}
+@media(max-width:860px){.bai{grid-template-columns:2.2em 1fr}.nut{grid-column:1/-1;grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.nut{grid-template-columns:1fr 1fr}.n{min-height:44px}.trong{display:none}}
 </style>
 </head>
 <body>
-<header class="dau"><div class="khung"><h1>ÔN TẬP &amp; LUYỆN THI TOÁN THPT (LỚP 10 · 11 · 12)</h1><p>Tổng hợp 34 đề ôn tập và thi thử (12 đề Toán 10 HK2 · 12 đề Toán 11 HK2 · 10 đề Toán 12) · Nguồn: TOANMATH.com</p></div></header>
+<header class="dau"><div class="khung"><h1>Tuyển tập 9 đề thi HK1 Toán 10 (có lời giải chi tiết)</h1><p>Nguồn tổng hợp từ TOANMATH.com — năm học 2026–2027 &amp; 2025–2026 (lưu ý ghi nguồn khi chia sẻ)</p></div></header>
 <main class="khung">
-<div class="tim"><input type="search" placeholder="Tìm đề theo tên…" aria-label="Tìm đề"></div>
-<div class="loc" role="group" aria-label="Lọc theo khối lớp">
-  <button type="button" class="loc-nut chon" data-khoi="tat-ca" aria-pressed="true">Tất cả <span class="loc-dem">0</span></button>
-  <button type="button" class="loc-nut" data-khoi="10" aria-pressed="false">Toán 10 <span class="loc-dem">0</span></button>
-  <button type="button" class="loc-nut" data-khoi="11" aria-pressed="false">Toán 11 <span class="loc-dem">0</span></button>
-  <button type="button" class="loc-nut" data-khoi="12" aria-pressed="false">Toán 12 <span class="loc-dem">0</span></button>
-</div>
-<h2 class="nhom">THI THỬ TỐT NGHIỆP THPT · TOÁN 12</h2>
-<div class="bai" data-khoi="12"><span class="so">1</span><div class="ten">Sở GD&amp;ĐT Hà Tĩnh · Mã đề 0101</div><div class="nut"><a class="n luyen-tap" href="de/ha-tinh-0101-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/ha-tinh-0101-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/ha-tinh-0101-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">2</span><div class="ten">Sở GD&amp;ĐT Sơn La (Lần 3) · Mã đề 0110</div><div class="nut"><a class="n luyen-tap" href="de/son-la-l3-0110-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/son-la-l3-0110-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/son-la-l3-0110-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">3</span><div class="ten">THPT Nguyễn Trung Trực (TP.HCM) · Mã đề 0013</div><div class="nut"><a class="n luyen-tap" href="de/nguyen-trung-truc-0013-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/nguyen-trung-truc-0013-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/nguyen-trung-truc-0013-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">4</span><div class="ten">THPT Trần Phú (TP.HCM) · Mã đề 1004</div><div class="nut"><a class="n luyen-tap" href="de/tran-phu-1004-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/tran-phu-1004-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/tran-phu-1004-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">5</span><div class="ten">THPT Phan Huy Chú (Hà Nội) · Mã đề 0103</div><div class="nut"><a class="n luyen-tap" href="de/phan-huy-chu-0103-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/phan-huy-chu-0103-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/phan-huy-chu-0103-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">6</span><div class="ten">Sở GD&amp;ĐT Nghệ An (Đợt 1) · Mã đề 0101</div><div class="nut"><a class="n luyen-tap" href="de/nghe-an-d1-0101-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/nghe-an-d1-0101-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/nghe-an-d1-0101-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">7</span><div class="ten">Sở GD&amp;ĐT Bắc Ninh (Lần 2) · Mã đề 0101</div><div class="nut"><a class="n luyen-tap" href="de/bac-ninh-l2-0101-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/bac-ninh-l2-0101-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/bac-ninh-l2-0101-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">8</span><div class="ten">Sở GD&amp;ĐT Thái Nguyên (Đợt 2) · Mã đề 0101</div><div class="nut"><a class="n luyen-tap" href="de/thai-nguyen-d2-0101-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/thai-nguyen-d2-0101-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/thai-nguyen-d2-0101-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">9</span><div class="ten">Sở GD&amp;ĐT Hưng Yên (Lần 2) · Mã đề 0101</div><div class="nut"><a class="n luyen-tap" href="de/hung-yen-l2-0101-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/hung-yen-l2-0101-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/hung-yen-l2-0101-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="12"><span class="so">10</span><div class="ten">Sở GD&amp;ĐT Tuyên Quang (Lần 2) · Mã đề 0118</div><div class="nut"><a class="n luyen-tap" href="de/tuyen-quang-l2-0118-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/tuyen-quang-l2-0118-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/tuyen-quang-l2-0118-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 10 HK2 · Chương 6 · Hàm số, đồ thị và ứng dụng</h2>
-<div class="bai" data-khoi="10"><span class="so">1</span><div class="ten">Chương 6 · Đề 1 — Hàm số, đồ thị và ứng dụng</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c6-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c6-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c6-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">2</span><div class="ten">Chương 6 · Đề 2 — Hàm số, đồ thị và ứng dụng</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c6-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c6-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c6-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">3</span><div class="ten">Chương 6 · Đề 3 — Hàm số, đồ thị và ứng dụng</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c6-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c6-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c6-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 10 HK2 · Chương 7 · Phương pháp tọa độ trong mặt phẳng</h2>
-<div class="bai" data-khoi="10"><span class="so">4</span><div class="ten">Chương 7 · Đề 1 — Phương pháp tọa độ trong mặt phẳng</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c7-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c7-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c7-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">5</span><div class="ten">Chương 7 · Đề 2 — Phương pháp tọa độ trong mặt phẳng</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c7-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c7-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c7-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">6</span><div class="ten">Chương 7 · Đề 3 — Phương pháp tọa độ trong mặt phẳng</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c7-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c7-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c7-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 10 HK2 · Chương 8 · Đại số tổ hợp</h2>
-<div class="bai" data-khoi="10"><span class="so">7</span><div class="ten">Chương 8 · Đề 1 — Đại số tổ hợp</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c8-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c8-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c8-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">8</span><div class="ten">Chương 8 · Đề 2 — Đại số tổ hợp</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c8-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c8-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c8-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">9</span><div class="ten">Chương 8 · Đề 3 — Đại số tổ hợp</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c8-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c8-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c8-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 10 HK2 · Chương 9 · Tính xác suất theo định nghĩa cổ điển</h2>
-<div class="bai" data-khoi="10"><span class="so">10</span><div class="ten">Chương 9 · Đề 1 — Tính xác suất theo định nghĩa cổ điển</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c9-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c9-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c9-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">11</span><div class="ten">Chương 9 · Đề 2 — Tính xác suất theo định nghĩa cổ điển</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c9-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c9-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c9-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="10"><span class="so">12</span><div class="ten">Chương 9 · Đề 3 — Tính xác suất theo định nghĩa cổ điển</div><div class="nut"><a class="n luyen-tap" href="toan10/de/t10-c9-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan10/de/t10-c9-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan10/de/t10-c9-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-
-<h2 class="nhom">TOÁN 11 HK2 · Chương 6. Hàm số mũ và hàm số lôgarit</h2>
-<div class="bai" data-khoi="11"><span class="so">1</span><div class="ten">Chương 6 · Ôn tập chương — Đề 1</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c6-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c6-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c6-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">2</span><div class="ten">Chương 6 · Ôn tập chương — Đề 2</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c6-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c6-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c6-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">3</span><div class="ten">Chương 6 · Ôn tập chương — Đề 3</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c6-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c6-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c6-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 11 HK2 · Chương 7. Quan hệ vuông góc trong không gian</h2>
-<div class="bai" data-khoi="11"><span class="so">4</span><div class="ten">Chương 7 · Ôn tập chương — Đề 1</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c7-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c7-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c7-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">5</span><div class="ten">Chương 7 · Ôn tập chương — Đề 2</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c7-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c7-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c7-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">6</span><div class="ten">Chương 7 · Ôn tập chương — Đề 3</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c7-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c7-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c7-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 11 HK2 · Chương 8. Các quy tắc tính xác suất</h2>
-<div class="bai" data-khoi="11"><span class="so">7</span><div class="ten">Chương 8 · Ôn tập chương — Đề 1</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c8-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c8-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c8-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">8</span><div class="ten">Chương 8 · Ôn tập chương — Đề 2</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c8-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c8-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c8-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">9</span><div class="ten">Chương 8 · Ôn tập chương — Đề 3</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c8-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c8-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c8-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<h2 class="nhom">TOÁN 11 HK2 · Chương 9. Đạo hàm</h2>
-<div class="bai" data-khoi="11"><span class="so">10</span><div class="ten">Chương 9 · Ôn tập chương — Đề 1</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c9-de01-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c9-de01-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c9-de01-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">11</span><div class="ten">Chương 9 · Ôn tập chương — Đề 2</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c9-de02-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c9-de02-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c9-de02-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-<div class="bai" data-khoi="11"><span class="so">12</span><div class="ten">Chương 9 · Ôn tập chương — Đề 3</div><div class="nut"><a class="n luyen-tap" href="toan11/de/t11-c9-de03-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="toan11/de/t11-c9-de03-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="toan11/de/t11-c9-de03-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
-
+<div class="tim" hidden><input type="search" placeholder="Tìm đề theo tên…" aria-label="Tìm đề"></div>
+<h2 class="nhom">Năm học 2026–2027</h2>
+<div class="bai"><span class="so">1</span><div class="ten">THPT Nguyễn Hữu Thọ (TP HCM) – Mã đề 101</div><div class="nut"><a class="n bai-giang" href="de/de-01-nguyen-huu-tho-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-01-nguyen-huu-tho-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-01-nguyen-huu-tho-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-01-nguyen-huu-tho-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">2</span><div class="ten">THPT Hà Huy Tập (TP HCM) – Mã đề 2001</div><div class="nut"><a class="n bai-giang" href="de/de-02-ha-huy-tap-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-02-ha-huy-tap-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-02-ha-huy-tap-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-02-ha-huy-tap-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">3</span><div class="ten">THPT Nguyễn Trãi (TP HCM) – Mã đề 013</div><div class="nut"><a class="n bai-giang" href="de/de-03-nguyen-trai-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-03-nguyen-trai-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-03-nguyen-trai-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-03-nguyen-trai-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">4</span><div class="ten">THPT Trần Phú (TP HCM) – Mã đề 1002</div><div class="nut"><a class="n bai-giang" href="de/de-04-tran-phu-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-04-tran-phu-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-04-tran-phu-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-04-tran-phu-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">5</span><div class="ten">THPT Linh Trung (TP HCM) – Mã đề 103</div><div class="nut"><a class="n bai-giang" href="de/de-05-linh-trung-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-05-linh-trung-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-05-linh-trung-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-05-linh-trung-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">6</span><div class="ten">THPT Trung Giã (Hà Nội) – Mã đề 1011</div><div class="nut"><a class="n bai-giang" href="de/de-06-trung-gia-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-06-trung-gia-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-06-trung-gia-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-06-trung-gia-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">7</span><div class="ten">THPT Nguyễn Thị Minh Khai (TP HCM) – Mã đề 6014</div><div class="nut"><a class="n bai-giang" href="de/de-07-nguyen-thi-minh-khai-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-07-nguyen-thi-minh-khai-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-07-nguyen-thi-minh-khai-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-07-nguyen-thi-minh-khai-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<h2 class="nhom">Năm học 2025–2026</h2>
+<div class="bai"><span class="so">8</span><div class="ten">THPT Phú Lộc (Huế) – Mã đề 132</div><div class="nut"><a class="n bai-giang" href="de/de-08-phu-loc-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-08-phu-loc-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-08-phu-loc-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-08-phu-loc-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
+<div class="bai"><span class="so">9</span><div class="ten">THPT Tây Thạnh (TP HCM) – Mã đề 126</div><div class="nut"><a class="n bai-giang" href="de/de-09-tay-thanh-bai-giang.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span> Bài giảng</a><a class="n luyen-tap" href="de/de-09-tay-thanh-luyen-tap.html" target="_blank" rel="noopener"><span aria-hidden="true">✍️</span> Luyện tập</a><a class="n lam-bai" href="de/de-09-tay-thanh-lam-bai.html" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Làm bài</a><a class="n trinh-chieu" href="de/de-09-tay-thanh-trinh-chieu.html" target="_blank" rel="noopener"><span aria-hidden="true">🖥️</span> Trình chiếu</a></div></div>
 <p id="khong" hidden>Không có đề nào khớp.</p>
 </main>
-<footer>Helinikenmath · Nguồn đề: TOANMATH.com</footer>
-<script id="du-lieu" type="application/json">{"tieu_de": "ĐỀ THI THỬ TỐT NGHIỆP THPT MÔN TOÁN 12 NĂM 2026", "phu_de": "Tổng hợp 10 đề thi thử từ các Sở GD&ĐT và trường THPT (nguồn: TOANMATH.com) · Luyện tập, làm bài tính giờ và trình chiếu", "chan_trang": "Helinikenmath · Nguồn đề: TOANMATH.com", "mau": "#1D4E7A", "de": [{"ma": "ha-tinh-0101", "ten": "Sở GD&ĐT Hà Tĩnh · Mã đề 0101", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "son-la-l3-0110", "ten": "Sở GD&ĐT Sơn La (Lần 3) · Mã đề 0110", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "nguyen-trung-truc-0013", "ten": "THPT Nguyễn Trung Trực (TP.HCM) · Mã đề 0013", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "tran-phu-1004", "ten": "THPT Trần Phú (TP.HCM) · Mã đề 1004", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "phan-huy-chu-0103", "ten": "THPT Phan Huy Chú (Hà Nội) · Mã đề 0103", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "nghe-an-d1-0101", "ten": "Sở GD&ĐT Nghệ An (Đợt 1) · Mã đề 0101", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "bac-ninh-l2-0101", "ten": "Sở GD&ĐT Bắc Ninh (Lần 2) · Mã đề 0101", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "thai-nguyen-d2-0101", "ten": "Sở GD&ĐT Thái Nguyên (Đợt 2) · Mã đề 0101", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "hung-yen-l2-0101", "ten": "Sở GD&ĐT Hưng Yên (Lần 2) · Mã đề 0101", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "tuyen-quang-l2-0118", "ten": "Sở GD&ĐT Tuyên Quang (Lần 2) · Mã đề 0118", "nhom": "THI THỬ TỐT NGHIỆP THPT · TOÁN 12", "ban": ["luyen-tap", "lam-bai", "trinh-chieu"]}]}</script>
+<footer>Biên soạn từ đề thi HK1 Toán 10 • Chuẩn định dạng webdetoan</footer>
+<script id="du-lieu" type="application/json">{"tieu_de": "Tuyển tập 9 đề thi HK1 Toán 10 (có lời giải chi tiết)", "phu_de": "Nguồn tổng hợp từ TOANMATH.com — năm học 2026–2027 & 2025–2026 (lưu ý ghi nguồn khi chia sẻ)", "chan_trang": "Biên soạn từ đề thi HK1 Toán 10 • Chuẩn định dạng webdetoan", "mau": "#85CED1", "de": [{"ma": "de-01-nguyen-huu-tho", "ten": "THPT Nguyễn Hữu Thọ (TP HCM) – Mã đề 101", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-02-ha-huy-tap", "ten": "THPT Hà Huy Tập (TP HCM) – Mã đề 2001", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-03-nguyen-trai", "ten": "THPT Nguyễn Trãi (TP HCM) – Mã đề 013", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-04-tran-phu", "ten": "THPT Trần Phú (TP HCM) – Mã đề 1002", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-05-linh-trung", "ten": "THPT Linh Trung (TP HCM) – Mã đề 103", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-06-trung-gia", "ten": "THPT Trung Giã (Hà Nội) – Mã đề 1011", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-07-nguyen-thi-minh-khai", "ten": "THPT Nguyễn Thị Minh Khai (TP HCM) – Mã đề 6014", "nhom": "Năm học 2026–2027", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-08-phu-loc", "ten": "THPT Phú Lộc (Huế) – Mã đề 132", "nhom": "Năm học 2025–2026", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}, {"ma": "de-09-tay-thanh", "ten": "THPT Tây Thạnh (TP HCM) – Mã đề 126", "nhom": "Năm học 2025–2026", "ban": ["bai-giang", "luyen-tap", "lam-bai", "trinh-chieu"]}]}</script>
 <script>
 (function(){
-  var b=[].slice.call(document.querySelectorAll('.bai'));
-  var t=document.querySelector('.tim');
-  var inp=t.querySelector('input');
-  var nuts=[].slice.call(document.querySelectorAll('.loc-nut'));
-  var khong=document.getElementById('khong');
-  var khoiHienTai='tat-ca';
-  t.hidden=false;
-
-  function g(s){
-    return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
-  }
-  function xacDinhKhoi(el){
-    if(el.dataset.khoi) return el.dataset.khoi;
-    var p=el.previousElementSibling;
-    while(p&&p.className!=='nhom') p=p.previousElementSibling;
-    var nhomTxt=g(p?p.textContent:'');
-    var tenTxt=g(el.children[1]?el.children[1].textContent:'');
-    var s=nhomTxt+' '+tenTxt;
-    if(/\btoan\s*10\b/.test(s)) return '10';
-    if(/\btoan\s*11\b/.test(s)) return '11';
-    if(/\btoan\s*12\b/.test(s)) return '12';
-    return 'khac';
-  }
-
-  var dem={'tat-ca':b.length,'10':0,'11':0,'12':0};
-  b.forEach(function(x){
-    var k=xacDinhKhoi(x);
-    x.dataset.khoi=k;
-    if(dem[k]!==undefined) dem[k]++;
+  var b=[].slice.call(document.querySelectorAll('.bai')),t=document.querySelector('.tim');
+  if(b.length<9)return; t.hidden=false;
+  function g(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase()}
+  t.firstChild.addEventListener('input',function(){
+    var q=g(this.value.trim()),n=0;
+    b.forEach(function(x){var ok=g(x.children[1].textContent).indexOf(q)>=0;x.hidden=!ok;n+=ok});
+    document.querySelectorAll('.nhom').forEach(function(h){var x=h.nextElementSibling,c=false;while(x&&x.className==='bai'){c=c||!x.hidden;x=x.nextElementSibling}h.hidden=!c});
+    document.getElementById('khong').hidden=n>0;
   });
-  nuts.forEach(function(btn){
-    var span=btn.querySelector('.loc-dem');
-    if(span) span.textContent=dem[btn.dataset.khoi]||0;
-  });
-
-  function apDungLoc(){
-    var q=g(inp.value.trim()),n=0;
-    b.forEach(function(x){
-      var okKhoi=khoiHienTai==='tat-ca'||x.dataset.khoi===khoiHienTai;
-      var okTen=!q||g(x.children[1].textContent).indexOf(q)>=0;
-      var ok=okKhoi&&okTen;
-      x.hidden=!ok;
-      n+=ok?1:0;
-    });
-    document.querySelectorAll('.nhom').forEach(function(h){
-      var x=h.nextElementSibling,c=false;
-      while(x&&x.className==='bai'){c=c||!x.hidden;x=x.nextElementSibling}
-      h.hidden=!c;
-    });
-    if(n===0){
-      khong.hidden=false;
-      if(!q&&khoiHienTai!=='tat-ca'&&dem[khoiHienTai]===0){
-        khong.textContent='Chưa có đề nào trong mục Toán '+khoiHienTai+'.';
-      }else{
-        khong.textContent='Không có đề nào khớp.';
-      }
-    }else{
-      khong.hidden=true;
-    }
-  }
-
-  nuts.forEach(function(btn){
-    btn.addEventListener('click',function(){
-      khoiHienTai=btn.dataset.khoi;
-      nuts.forEach(function(o){
-        var chon=o===btn;
-        o.classList.toggle('chon',chon);
-        o.setAttribute('aria-pressed',chon?'true':'false');
-      });
-      apDungLoc();
-    });
-  });
-  inp.addEventListener('input',apDungLoc);
 })();
 </script>
 </body>
