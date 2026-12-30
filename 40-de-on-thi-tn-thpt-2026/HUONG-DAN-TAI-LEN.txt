@@ -1,0 +1,36 @@
+HƯỚNG DẪN ĐƯA THƯ MỤC CON LÊN TRANG WEBDETOAN (MỤC TOÁN 12)
+==============================================================
+
+1. Giải nén file 40-de-on-thi-tn-thpt-2026-toan12.zip.
+   Bạn sẽ được 1 thư mục duy nhất:
+     40-de-on-thi-tn-thpt-2026/
+       ├── .nojekyll
+       ├── index.html          (mục lục 40 đề, 3 nút: Luyện tập / Làm bài / Trình chiếu)
+       ├── xem-de.html         (trang xem đề, chấm điểm tự động thang 10 & lời giải chi tiết)
+       ├── de-data.js          (dữ liệu ranh giới trang & đáp án đầy đủ 40/40 đề)
+       └── pdf/
+           └── 40-de-on-thi-tn-thpt-2026.pdf  (PDF gốc 17 MB, giữ nguyên công thức & hình vẽ)
+
+2. Tải thư mục con lên kho GitHub của trang webdetoan:
+   - Mở thư mục Toán 12 trong kho GitHub của bạn.
+   - Chọn Add file → Upload files (chỉ 5 file nên tải 1 lần là xong, không vượt giới hạn 100 file của GitHub).
+   - Đặt toàn bộ các file vào đường dẫn:  toan-12/40-de-on-thi-tn-thpt-2026/
+     (hoặc đúng tên thư mục Toán 12 hiện tại trên kho của bạn).
+   - Bấm Commit changes.
+
+3. Thêm 1 dòng liên kết trong file index.html của thư mục Toán 12 để mở thư mục con này:
+   <a class="bai" href="40-de-on-thi-tn-thpt-2026/index.html">
+     <span class="so">★</span>
+     <div class="ten">40 đề ôn thi tốt nghiệp THPT 2026 · Toán 12 (Có lời giải chi tiết)</div>
+     <div class="nut"><span class="n bai-giang">📂 Mở bộ 40 đề</span></div>
+   </a>
+
+4. Lưu ý nguồn & đối chiếu đáp án:
+   - Nguồn đề & lời giải: Thầy Trương Ngọc Vỹ (0978 333 093) · https://www.facebook.com/truongngocvy8/
+   - Khi đăng công khai lên GitHub Pages, vui lòng ghi rõ nguồn và xin phép tác giả nếu cần.
+   - Đã phát hiện & gắn ghi chú đối chiếu 5 lỗi nhỏ trong PDF gốc:
+     * Đề 1, Phần I, Câu 2: PDF ghi nhầm "Chọn A", đã chấm theo B (x = -π/2 + k2π).
+     * Đề 12, Phần I, Câu 10: PDF ghi nhầm "Chọn D", đã chấm theo C.
+     * Đề 26, Phần I, Câu 5: PDF thiếu dòng "Chọn C", đã bổ sung C.
+     * Đề 32, Phần I, Câu 3: PDF thiếu dòng "Chọn A", đã bổ sung A.
+     * Đề 37, Phần I, Câu 8: PDF ghi lỗi "Chọn BA", đã chuẩn hóa B.

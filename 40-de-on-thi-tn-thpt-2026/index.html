@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>40 Đề Ôn Thi Tốt Nghiệp THPT 2026 · Toán 12</title>
+<style>
+  :root {
+    --bg: #eaf2f8;
+    --card: #ffffff;
+    --border: #cbd8e6;
+    --text: #0f2537;
+    --muted: #4e657a;
+    --badge-bg: #dce9f5;
+    --badge-text: #1b3f63;
+    --btn-lt: #2b5d9a;
+    --btn-lt-h: #214a7d;
+    --btn-lb: #b94035;
+    --btn-lb-h: #963228;
+    --btn-tc: #7e2e70;
+    --btn-tc-h: #622257;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  .wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px 16px 48px;
+  }
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #1b4f8a;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 6px 12px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+  }
+  .back:hover { background: #f0f6fc; }
+  .search-box {
+    flex: 1 1 240px;
+    max-width: 340px;
+  }
+  .search-box input {
+    width: 100%;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 14px;
+    background: #fff;
+    color: var(--text);
+    outline: none;
+  }
+  .search-box input:focus { border-color: var(--btn-lt); box-shadow: 0 0 0 3px rgba(43,93,154,.12); }
+  h1.section-title {
+    margin: 8px 0 4px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    color: #102a43;
+  }
+  .subtitle {
+    margin: 0 0 18px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .subtitle a { color: #1b4f8a; text-decoration: none; font-weight: 600; }
+  .subtitle a:hover { text-decoration: underline; }
+  .stats {
+    display: inline-flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: var(--badge-text);
+  }
+  .stat-pill {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 12px 16px;
+    box-shadow: 0 1px 3px rgba(15,37,55,0.04);
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .row:hover {
+    border-color: #9cb6cf;
+    box-shadow: 0 3px 10px rgba(15,37,55,0.07);
+  }
+  .num {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 50%;
+    background: var(--badge-bg);
+    color: var(--badge-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+  }
+  .info {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .meta {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background .15s, transform .08s;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn.lt { background: var(--btn-lt); }
+  .btn.lt:hover { background: var(--btn-lt-h); }
+  .btn.lb { background: var(--btn-lb); }
+  .btn.lb:hover { background: var(--btn-lb-h); }
+  .btn.tc { background: var(--btn-tc); }
+  .btn.tc:hover { background: var(--btn-tc-h); }
+  footer {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer a { color: #1b4f8a; }
+  .empty {
+    text-align: center;
+    padding: 36px 16px;
+    background: #fff;
+    border: 1px dashed var(--border);
+    border-radius: 14px;
+    color: var(--muted);
+  }
+  @media (max-width: 720px) {
+    .row { flex-wrap: wrap; gap: 10px; padding: 12px; }
+    .info { flex: 1 1 calc(100% - 48px); }
+    .title { white-space: normal; }
+    .actions { width: 100%; justify-content: stretch; }
+    .btn { flex: 1 1 0; padding: 9px 8px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back" href="../index.html">← Quay lại Toán 12</a>
+    <div class="search-box">
+      <input id="q" type="search" placeholder="Tìm nhanh: Đề 1, Đề 15, 25..." aria-label="Tìm đề">
+    </div>
+  </div>
+
+  <h1 class="section-title" id="pageTitle">THI THỬ TỐT NGHIỆP THPT · TOÁN 12</h1>
+  <p class="subtitle" id="pageSub"></p>
+
+  <div class="stats">
+    <span class="stat-pill">40 đề thi · 90 phút/đề</span>
+    <span class="stat-pill">Cấu trúc mới: 12 TN · 4 Đ/S · 6 TLN</span>
+    <span class="stat-pill">Có phiếu chấm tự động & lời giải chi tiết</span>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <footer>
+    Nguồn đề & lời giải: <b>Trương Ngọc Vỹ</b> (0978 333 093) ·
+    <a href="https://www.facebook.com/truongngocvy8/" target="_blank" rel="noopener">facebook.com/truongngocvy8</a>.
+    Lưu ý: Vui lòng xin phép tác giả và ghi rõ nguồn nếu chia sẻ công khai.
+  </footer>
+</div>
+
+<script src="de-data.js"></script>
+<script>
+(function() {
+  const data = window.WEB_DE_DATA;
+  document.getElementById("pageTitle").textContent = data.title;
+  document.getElementById("pageSub").innerHTML =
+    data.subtitle + ' · <a href="' + data.sourceUrl + '" target="_blank" rel="noopener">Trang nguồn</a>';
+
+  const listEl = document.getElementById("list");
+  const qEl = document.getElementById("q");
+
+  function render(filter) {
+    const f = (filter || "").trim().toLowerCase();
+    const items = data.exams.filter(e => {
+      if (!f) return true;
+      return e.title.toLowerCase().includes(f) ||
+             String(e.num).includes(f) ||
+             ("đề " + e.num).includes(f) ||
+             ("de " + e.num).includes(f);
+    });
+    if (!items.length) {
+      listEl.innerHTML = '<div class="empty">Không tìm thấy đề phù hợp.</div>';
+      return;
+    }
+    listEl.innerHTML = items.map(e => {
+      const base = "xem-de.html?de=" + encodeURIComponent(e.id);
+      const hasNote = e.notes && e.notes.length ? " · Có ghi chú đối chiếu đáp án" : "";
+      return `
+        <div class="row">
+          <div class="num">${e.num}</div>
+          <div class="info">
+            <div class="title">${e.title}</div>
+            <div class="meta">Đề: ${e.dePages} trang · Lời giải: ${e.lgPages} trang · 90 phút${hasNote}</div>
+          </div>
+          <div class="actions">
+            <a class="btn lt" href="${base}&mode=luyen-tap">✍️ Luyện tập</a>
+            <a class="btn lb" href="${base}&mode=lam-bai">📝 Làm bài</a>
+            <a class="btn tc" href="${base}&mode=trinh-chieu">🖥️ Trình chiếu</a>
+          </div>
+        </div>`;
+    }).join("");
+  }
+
+  qEl.addEventListener("input", () => render(qEl.value));
+  render("");
+})();
+</script>
+</body>
+</html>
