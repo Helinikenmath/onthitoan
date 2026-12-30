@@ -1,0 +1,8 @@
+HƯỚNG DẪN TẢI LÊN TRANG WEBDETOAN (GITHUB PAGES)
+=================================================
+1. Giải nén file webdetoan-40-de-toan12.zip.
+   Bên trong có sẵn ở ngay ngoài cùng:
+   - index.html  (đã chèn sẵn mục TOÁN 12 · 40 đề ôn thi tốt nghiệp THPT 2026 khớp 100% giao diện & bộ lọc Toán 12)
+   - toan12/40-de-on-thi-tn-thpt-2026/  (thư mục con giống cấu trúc toan12/ly-thuyet/)
+2. Kéo index.html và thư mục toan12/ thả lên kho GitHub (Add file → Upload files → Commit changes).
+3. Chờ 1–2 phút và nhấn Ctrl + F5 để tải lại trang webdetoan.
